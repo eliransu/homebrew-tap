@@ -4,30 +4,30 @@
 class Enterplace < Formula
   desc "Open source AI gateway built for governance"
   homepage "https://enterplace.dev"
-  version "1.0.1"
+  version "1.0.2"
   # The binary is the single Enterplace build: Apache-2.0 crates plus enterprise/ under its own license, which stays off
   # without a license key. Both license files are in the tarball.
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/eliransu/enterplace/releases/download/v1.0.1/enterplace-1.0.1-4597341fe07b-aarch64-apple-darwin.tar.gz"
-      sha256 "43bda7f80b6172872f2b90e3c890b747b544430f985262a0dac0c1e197bf89e4"
+      url "https://github.com/eliransu/enterplace/releases/download/v1.0.2/enterplace-1.0.2-0141c5741bcd-aarch64-apple-darwin.tar.gz"
+      sha256 "430c8dd13d7215ba401681982fcae11931b80980d2808ab81c16cef3347ae1f3"
     end
     on_intel do
-      url "https://github.com/eliransu/enterplace/releases/download/v1.0.1/enterplace-1.0.1-4597341fe07b-x86_64-apple-darwin.tar.gz"
-      sha256 "f47294f26e40b8b6ae9f60b508c44fe4250a0a0e5005fea888a967c59ead0a77"
+      url "https://github.com/eliransu/enterplace/releases/download/v1.0.2/enterplace-1.0.2-0141c5741bcd-x86_64-apple-darwin.tar.gz"
+      sha256 "f933c53b51e2015f89d98afe8fad78cb4a3d15caf367b946b3d79a538f24b264"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/eliransu/enterplace/releases/download/v1.0.1/enterplace-1.0.1-4597341fe07b-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "8f98edd276d8cacc2ae2b6238498e043f7f2d3389d99c9ae95c3a8aebbfbf40b"
+      url "https://github.com/eliransu/enterplace/releases/download/v1.0.2/enterplace-1.0.2-0141c5741bcd-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "a884ab1077b6a945077a9b8494b11f2ab8cfa262c031e6c612098362da3a8fda"
     end
     on_intel do
-      url "https://github.com/eliransu/enterplace/releases/download/v1.0.1/enterplace-1.0.1-4597341fe07b-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "46cc4550300b1efd01254f970cb0f5a9dbd73f337660612afd4dbc3123c7001c"
+      url "https://github.com/eliransu/enterplace/releases/download/v1.0.2/enterplace-1.0.2-0141c5741bcd-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "b3076a2bea1b49f309b0c5e3fd6f037d4854bb759d682804dfb287603cd19d1c"
     end
   end
 
